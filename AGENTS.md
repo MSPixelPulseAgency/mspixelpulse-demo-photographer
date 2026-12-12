@@ -4,7 +4,7 @@ Only edit this standalone photography demo. Verify git root/remote/branch and Ve
 
 All stock imagery, studio stories, Ari, testimonials, collections and prices are demo content. Never imply actual clients, staff, awards, credentials or availability. The inquiry stays in-browser, sends and stores nothing, and cannot confirm bookings. Never add paid services or analytics silently.
 
-Read the role-specific files in .ai-agents. Run typecheck, lint, unit tests and build. Verify gallery/menu keyboard behavior, form feedback, reduced motion and nine requested responsive widths. Keep canonical domain and sitemap accurate. Commit/push reviewed changes only; deploy only within explicit user authorization. Preserve unrelated repositories, DNS and approved/sent outreach.
+Read the role-specific files in .ai-agents. Run typecheck, lint, unit tests and build. Verify gallery/menu keyboard behavior, form feedback, reduced motion and nine requested responsive widths. Keep the canonical domain accurate and the sitewide `noindex, follow` in place (no sitemap; robots.txt allows crawling so the noindex is seen). Commit/push reviewed changes only; deploy only within explicit user authorization. Preserve unrelated repositories, DNS and approved/sent outreach.
 
 <!-- BEGIN:nextjs-agent-rules -->
 
