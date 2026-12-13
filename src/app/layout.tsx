@@ -41,7 +41,8 @@ export const metadata: Metadata = {
     "AUREL FRAME — Moments Become Masterpieces.",
     "A fictional editorial photography and cinematography studio by MSPixelPulse.",
   ).twitter,
-  robots: { index: true, follow: true },
+  // Concept demo: stays public for prospects but out of search results.
+  robots: { index: false, follow: true },
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },

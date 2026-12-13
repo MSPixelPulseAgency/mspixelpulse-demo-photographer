@@ -9,7 +9,7 @@ Pages: Home, Portfolio (six stock editorial collections), Services, About, Exper
 
 Content/demo safety: Ari is fictional; photographs are licensed stock, never actual staff/client work. Testimonials and pricing are illustrative. Preserve all disclosures and image alt text/credits. Never fabricate awards, claims or real business addresses. Never send/store inquiry data or confirm a booking.
 
-SEO: unique page metadata, one H1, logical headings, internal links, canonical domain https://photographer.mspixelpulse.com, sitemap/robots, original OG assets.
+SEO: unique page metadata, one H1, logical headings, internal links, canonical domain https://photographer.mspixelpulse.com, original OG assets. The site is a concept demo: keep the sitewide `noindex, follow` (layout metadata and the `X-Robots-Tag` header in next.config.ts), keep robots.txt at `Allow: /` and publish no sitemap.
 
 Deployment: Next.js, existing team, project mspixelpulse-demo-photographer, main branch, npm install / npm run build. Run typecheck/lint/test/build plus live QA. No paid upgrades, databases or secrets. Require user-authorized deployment.
 
