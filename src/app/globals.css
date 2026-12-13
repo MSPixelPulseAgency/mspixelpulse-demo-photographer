@@ -3071,6 +3071,11 @@ footer p {
   gap: 20px;
   border-color: #ffffff35;
 }
+.footer-bottom > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
 .disclosure {
   color: #cfc5b9;
   font-size: 14px;
